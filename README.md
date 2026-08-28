@@ -11,7 +11,19 @@ and as the tool layer for [`msp-triage-agent`](../msp-triage-agent), which runs
 a tool-calling loop against these five tools over stdio instead of writing its
 own replies from a prompt.
 
-That second path is worth two numbers, measured over three runs of that
+## Where the Rules Live
+
+[![Watch Where the Rules Live — a two-minute visual walkthrough](docs/assets/where-the-rules-live-thumbnail.png)](https://jackson-dm.github.io/msp-triage-agent/where-the-rules-live.html)
+
+**[Watch the two-minute visual walkthrough →](https://jackson-dm.github.io/msp-triage-agent/where-the-rules-live.html)**
+
+Made with Claude Design and narrated with ElevenLabs, the walkthrough connects
+this code-enforced tool layer with the evals-first
+[`msp-triage-agent`](https://github.com/Jackson-DM/msp-triage-agent) that
+measures it. The presentation is the guided tour; the code, guardrails, and
+measured results live in the two repositories.
+
+The integrated path is worth two numbers, measured over three runs of that
 project's frozen 26-ticket suite.
 
 **`draft_response` refused all six security tickets in all three runs** — six
@@ -42,8 +54,6 @@ model's own judgment did not. What it does not show is harm prevented.
 > single-sample round-six session could not distinguish improvement from noise.
 > A sealed holdout and a fixed comparison rule are in place for the next attempt
 > — see [`eval/README.md`](eval/README.md).
->
-> Not built: a demo video.
 
 ---
 
